@@ -3,8 +3,8 @@
   "bundler": "metro",
   "fileMetadata": {
     "web": {
-      "bundle": "_expo/static/js/web/entry-0f5163901dd829adbc612604ea446409.js",
-      "css": "_expo/static/css/global-17e71b15bc1fae2bd6ffeaee2b2b84da.css"
+      "bundle": "_expo/static/js/web/entry-dd02e00bc0aba25f5db1180f4210d508.js",
+      "css": "_expo/static/css/global-afd95f79f531507b470f3475c28de1c7.css"
     }
   }
 }
